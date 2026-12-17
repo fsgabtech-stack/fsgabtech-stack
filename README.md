@@ -1,65 +1,80 @@
 # Fabio Gabassi
 
-**Software Engineer | Full Stack & Applied AI**
+**Software Engineer · Full Stack · Backend · Applied AI**
 
-Brazil (UTC−3) · Open to remote opportunities in Brazil and internationally
+Brazil (UTC−3) · Mid-level developer · Open to remote opportunities
 
-[LinkedIn](https://www.linkedin.com/in/fabio-da-s-gabassi-18001b424/) · [Public code](https://github.com/fsgabtech-stack/EliteHub-Market) · [Portfolio](https://github.com/fsgabtech-stack)
+[Connect on LinkedIn](https://www.linkedin.com/in/fabio-da-s-gabassi-18001b424/) · [Engineering portfolio](#selected-projects) · [Technical focus](#technical-focus)
 
-I build and improve software products at the intersection of SaaS, backend engineering and applied artificial intelligence. My focus is translating product requirements into maintainable applications, reliable integrations and secure user workflows — with attention to testing, data integrity and developer experience.
+I build and improve SaaS products, API-driven applications and AI-powered systems. My work combines product engineering with reliable backend services, thoughtful user experiences and practical integration of artificial intelligence. I prioritize maintainable code, data integrity, security and continuous validation.
 
 ---
 
-## Engineering capabilities
+## Selected projects
 
-| Domain | Areas of practice |
+### Owner AI / OTS Workspace
+**AI-powered development environment** · Applied AI / Developer experience
+
+- Engineering work on AI-assisted development, collaborative workspaces and IDE workflows.
+- Focus on application architecture, user-facing development tools and reliable interactions between services.
+
+### Luas.app
+**Conversational AI platform** · Applied AI / Product engineering
+
+- Worked on contextual conversational experiences, retrieval-augmented generation (RAG), and reliability.
+- Focus on secure account workflows and maintainable AI product experiences.
+
+### BlockStamp
+**Digital provenance platform** · Backend / Blockchain
+
+- Engineering work involving digital record integrity, blockchain-oriented software and secure integrations.
+- Focus on traceability, secure processing and software quality.
+
+### Orvian
+**Financial SaaS platform** · Full Stack / SaaS
+
+- Product engineering for financial workflows and SaaS architecture.
+- Focus on usability, data consistency and reliable application behavior.
+
+### EliteHub Market
+**Marketplace application** · Full Stack / E-commerce
+
+- Full-stack application involving web interfaces, backend services and database persistence.
+- Technology stack includes React, TypeScript, Node.js and PostgreSQL; repository also contains automated validation workflows.
+- Source repository is private. This overview intentionally omits implementation details, API routes and internal configuration.
+
+### QLE
+**Local AI and language model integration** · Applied AI
+
+- Work focused on local AI and language model integration.
+- Interested in practical use cases for intelligent applications and model-powered workflows.
+
+> Portfolio scope: this is a curated overview of professional work. Proprietary source code, credentials, customer data and internal implementation details are excluded. Project summaries do not imply sole authorship, independent certification or unrestricted public access.
+
+---
+
+## Technical focus
+
+| Area | Technologies & practices |
 | :--- | :--- |
-| **Full Stack** | TypeScript, React, Vite, application workflows and accessible interfaces |
-| **Backend & APIs** | Node.js, Express, REST, OpenAPI, PostgreSQL, asynchronous processing and integrations |
-| **Applied AI** | Generative AI, LLM integration, retrieval-augmented generation (RAG), tool calling and agent workflows |
-| **SaaS & Architecture** | Authentication, authorization, data integrity, persistence, integrations and product engineering |
-| **Quality & Delivery** | Automated testing, CI/CD, debugging, security review and maintainability |
+| **Frontend** | React, TypeScript, Vite, responsive application workflows |
+| **Backend** | Node.js, Express, Python, REST APIs, OpenAPI |
+| **Data** | PostgreSQL, data modeling, persistence and integrity |
+| **Applied AI** | Generative AI, LLMs, RAG, tool calling, AI agents |
+| **SaaS engineering** | Integrations, authentication, authorization and product architecture |
+| **Quality** | Automated tests, CI/CD, debugging, security reviews and maintainability |
 
-## Featured public project
+## Engineering approach
 
-### [EliteHub Market](https://github.com/fsgabtech-stack/EliteHub-Market)
+- **Product:** understand the user problem and define a clear scope before implementation.
+- **Architecture:** prefer explicit contracts and maintainable boundaries between systems.
+- **Reliability:** validate changes through tests, review and reproducible workflows.
+- **Security:** distinguish public documentation from private code, credentials and operational data.
 
-A full-stack marketplace application with a React frontend, Node.js/Express API and PostgreSQL persistence. The public repository demonstrates practical engineering across application layers, including API contracts and asynchronous processing.
+## Open to opportunities
 
-**Engineering highlights**
+Interested in mid-level and junior roles in **Full Stack Development, Backend Engineering and Applied AI**. Available for remote opportunities in Brazil and internationally, particularly in SaaS products and AI-powered applications.
 
-- React 19, TypeScript and Vite frontend; Express 5 backend and PostgreSQL database.
-- API contract documented with OpenAPI; separate background worker for asynchronous events.
-- Transactional outbox processing with row locking and leases; checkout idempotency and sandbox payment integration documented in the repository.
-- Optional Redis and S3-compatible infrastructure; automated lint, type checking, testing, builds and end-to-end validation configured in GitHub Actions.
+**Português (BR):** Desenvolvedor Pleno com experiência em projetos SaaS, desenvolvimento de APIs e inteligência artificial aplicada. Busco oportunidades em equipes de engenharia com foco em qualidade, segurança e evolução de produtos digitais.
 
-**Evidence:** [Source code](https://github.com/fsgabtech-stack/EliteHub-Market) · [CI history](https://github.com/fsgabtech-stack/EliteHub-Market/actions) · [Successful historical run](https://github.com/fsgabtech-stack/EliteHub-Market/actions/runs/33423038602)
-
-> Validation note: historical CI runs passed; the more recent September 3 run failed at lint. The project is presented as an engineering portfolio, not a claim of production certification.
-
-## Selected professional projects
-
-| Project | Domain | Engineering focus |
-| :--- | :--- | :--- |
-| **Owner AI / OTS Workspace** | AI-powered developer tools | Collaborative workspaces, AI-assisted development and IDE integration |
-| **Luas.app** | Conversational AI | Contextual AI experiences, RAG, reliability and product security |
-| **BlockStamp** | Digital provenance | Blockchain-oriented software, record integrity and secure integrations |
-| **Orvian** | Financial SaaS | Product engineering, financial workflows and SaaS architecture |
-| **QLE** | Applied AI | Local AI and language model integration |
-
-These projects represent professional experience. Proprietary repositories and customer information are not published here; the public portfolio intentionally separates shareable engineering evidence from confidential work.
-
-## How I approach engineering
-
-- **Product first:** understand requirements, user workflows and constraints before implementing.
-- **Reliable systems:** establish explicit API contracts, authorization boundaries and consistent persistence.
-- **Practical AI:** integrate language models around real product use cases, not just demonstrations.
-- **Evidence-driven delivery:** prefer automated validation, reproducible workflows and transparent limitations.
-
-## Opportunities
-
-Open to **mid-level and junior software engineering roles** in Full Stack, Backend and Applied AI. Interested in remote teams building SaaS products, API-driven platforms and intelligent applications.
-
-**Português (BR):** Desenvolvedor Pleno com atuação em produtos SaaS, APIs e inteligência artificial aplicada. Busco oportunidades remotas em desenvolvimento Full Stack, Backend e IA, no Brasil e no exterior.
-
-[Connect on LinkedIn](https://www.linkedin.com/in/fabio-da-s-gabassi-18001b424/)
+[Let's connect on LinkedIn](https://www.linkedin.com/in/fabio-da-s-gabassi-18001b424/)
