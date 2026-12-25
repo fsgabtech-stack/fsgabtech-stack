@@ -1,80 +1,102 @@
-# Fabio Gabassi
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+    <img alt="Fabio Gabassi — Software Engineer · Full Stack · Backend · Applied AI" src="./assets/hero-dark.svg" width="100%" />
+  </picture>
 
-**Software Engineer · Full Stack · Backend · Applied AI**
+  <br /><br />
 
-Brazil (UTC−3) · Mid-level developer · Open to remote opportunities
+  <a href="https://www.linkedin.com/in/fabio-da-s-gabassi-18001b424/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-linkedin-light.svg" />
+      <img alt="LinkedIn" src="./assets/btn-linkedin-dark.svg" height="34" />
+    </picture>
+  </a>
+  &nbsp;
+  <a href="#selected-work">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-work-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-work-light.svg" />
+      <img alt="Selected Work" src="./assets/btn-work-dark.svg" height="34" />
+    </picture>
+  </a>
+  &nbsp;
+  <a href="#technical-focus">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-stack-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-stack-light.svg" />
+      <img alt="Tech Stack" src="./assets/btn-stack-dark.svg" height="34" />
+    </picture>
+  </a>
+  &nbsp;
+  <a href="#open-to-opportunities">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-avail-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-avail-light.svg" />
+      <img alt="Availability" src="./assets/btn-avail-dark.svg" height="34" />
+    </picture>
+  </a>
+</div>
 
-[Connect on LinkedIn](https://www.linkedin.com/in/fabio-da-s-gabassi-18001b424/) · [Engineering portfolio](#selected-projects) · [Technical focus](#technical-focus)
+<br />
 
-I build and improve SaaS products, API-driven applications and AI-powered systems. My work combines product engineering with reliable backend services, thoughtful user experiences and practical integration of artificial intelligence. I prioritize maintainable code, data integrity, security and continuous validation.
+<sub>01 // OVERVIEW</sub>
+### About
 
----
+I build and improve SaaS products, API-driven applications, and AI-powered systems. My work combines product engineering with reliable backend services, thoughtful user experiences, and practical integration of artificial intelligence — prioritizing maintainable code, data integrity, security, and continuous validation.
 
-## Selected projects
+<br />
 
-### Owner AI / OTS Workspace
-**AI-powered development environment** · Applied AI / Developer experience
+<sub>02 // PORTFOLIO</sub>
+### Selected work
 
-- Engineering work on AI-assisted development, collaborative workspaces and IDE workflows.
-- Focus on application architecture, user-facing development tools and reliable interactions between services.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/projects-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/projects-light.svg" />
+  <img alt="Selected work: Owner AI / OTS Workspace, Luas.app, BlockStamp, Orvian, EliteHub Market, QLE" src="./assets/projects-dark.svg" width="100%" />
+</picture>
 
-### Luas.app
-**Conversational AI platform** · Applied AI / Product engineering
+> **Portfolio scope:** Curated overview of professional work. Proprietary source code, credentials, customer data, and internal implementation details (such as API routes and internal configuration) are intentionally omitted. Summaries do not imply sole authorship, independent certification, or unrestricted public access.
 
-- Worked on contextual conversational experiences, retrieval-augmented generation (RAG), and reliability.
-- Focus on secure account workflows and maintainable AI product experiences.
+<br />
 
-### BlockStamp
-**Digital provenance platform** · Backend / Blockchain
+<sub>03 // CAPABILITIES</sub>
+### Technical focus
 
-- Engineering work involving digital record integrity, blockchain-oriented software and secure integrations.
-- Focus on traceability, secure processing and software quality.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
+  <img alt="Technical focus across Frontend, Backend, Data, Applied AI, SaaS Engineering, and Quality & Security" src="./assets/stack-dark.svg" width="100%" />
+</picture>
 
-### Orvian
-**Financial SaaS platform** · Full Stack / SaaS
+<br />
 
-- Product engineering for financial workflows and SaaS architecture.
-- Focus on usability, data consistency and reliable application behavior.
+<sub>04 // PRINCIPLES</sub>
+### Engineering approach
 
-### EliteHub Market
-**Marketplace application** · Full Stack / E-commerce
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/approach-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/approach-light.svg" />
+  <img alt="Engineering approach: Product, Architecture, Reliability, Security" src="./assets/approach-dark.svg" width="100%" />
+</picture>
 
-- Full-stack application involving web interfaces, backend services and database persistence.
-- Technology stack includes React, TypeScript, Node.js and PostgreSQL; repository also contains automated validation workflows.
-- Source repository is private. This overview intentionally omits implementation details, API routes and internal configuration.
+<br />
 
-### QLE
-**Local AI and language model integration** · Applied AI
+<sub>05 // AVAILABILITY</sub>
+### Open to opportunities
 
-- Work focused on local AI and language model integration.
-- Interested in practical use cases for intelligent applications and model-powered workflows.
+- **English:** Mid-level engineer open to remote roles in **Full Stack Development, Backend Engineering, and Applied AI** in Brazil and internationally — particularly in SaaS products and AI-powered applications.
+- **Português (BR):** Desenvolvedor Pleno com experiência em projetos SaaS, desenvolvimento de APIs e inteligência artificial aplicada. Busco oportunidades remotas em equipes de engenharia com foco em qualidade, segurança e evolução de produtos digitais.
 
-> Portfolio scope: this is a curated overview of professional work. Proprietary source code, credentials, customer data and internal implementation details are excluded. Project summaries do not imply sole authorship, independent certification or unrestricted public access.
-
----
-
-## Technical focus
-
-| Area | Technologies & practices |
-| :--- | :--- |
-| **Frontend** | React, TypeScript, Vite, responsive application workflows |
-| **Backend** | Node.js, Express, Python, REST APIs, OpenAPI |
-| **Data** | PostgreSQL, data modeling, persistence and integrity |
-| **Applied AI** | Generative AI, LLMs, RAG, tool calling, AI agents |
-| **SaaS engineering** | Integrations, authentication, authorization and product architecture |
-| **Quality** | Automated tests, CI/CD, debugging, security reviews and maintainability |
-
-## Engineering approach
-
-- **Product:** understand the user problem and define a clear scope before implementation.
-- **Architecture:** prefer explicit contracts and maintainable boundaries between systems.
-- **Reliability:** validate changes through tests, review and reproducible workflows.
-- **Security:** distinguish public documentation from private code, credentials and operational data.
-
-## Open to opportunities
-
-Interested in mid-level and junior roles in **Full Stack Development, Backend Engineering and Applied AI**. Available for remote opportunities in Brazil and internationally, particularly in SaaS products and AI-powered applications.
-
-**Português (BR):** Desenvolvedor Pleno com experiência em projetos SaaS, desenvolvimento de APIs e inteligência artificial aplicada. Busco oportunidades em equipes de engenharia com foco em qualidade, segurança e evolução de produtos digitais.
-
-[Let's connect on LinkedIn](https://www.linkedin.com/in/fabio-da-s-gabassi-18001b424/)
+<div align="center">
+  <br />
+  <a href="https://www.linkedin.com/in/fabio-da-s-gabassi-18001b424/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-linkedin-light.svg" />
+      <img alt="Connect on LinkedIn" src="./assets/btn-linkedin-dark.svg" height="34" />
+    </picture>
+  </a>
+</div>
